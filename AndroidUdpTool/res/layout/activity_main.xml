@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="12dp">
+
+        <EditText
+            android:id="@+id/etListenPort"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="本机监听端口"
+            android:inputType="number"
+            android:text="9000" />
+
+        <EditText
+            android:id="@+id/etTargetIp"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="目标IP地址"
+            android:text="192.168.1.100" />
+
+        <EditText
+            android:id="@+id/etTargetPort"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="目标端口"
+            android:inputType="number"
+            android:text="9001" />
+
+        <Button
+            android:id="@+id/btnStartListen"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="开始监听" />
+
+        <ToggleButton
+            android:id="@+id/tbSend"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:textOff="发送关闭"
+            android:textOn="发送开启" />
+
+        <TextView
+            android:id="@+id/tvRate"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:text="接收速率: 0 B/s" />
+
+        <TextView
+            android:id="@+id/tvLog"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="日志\n" />
+
+    </LinearLayout>
+</ScrollView>
